@@ -6,5 +6,6 @@
 		</attributes>
 	</classpathentry>
 	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="/home/alumno03/proyectos/jar/zoo-externos.jar"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>

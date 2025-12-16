@@ -20,8 +20,8 @@ public class Cuidador extends EmpleadoZoo{
 	}
 
 
-	public Cuidador(String nombre, int edad, String dni, LocalDate fechaAlta, String turno, double nivelCondicionFisica,
-			boolean tieneFormacionPeligrosos) {
+	public Cuidador(String nombre, int edad, String dni, LocalDate fechaAlta, double nivelCondicionFisica, boolean tieneFormacionPeligrosos,
+			 String turno) {
 		super(nombre, edad, dni, fechaAlta, turno);
 		validarNivelCondicionFisica(nivelCondicionFisica);
 		this.tieneFormacionPeligrosos = tieneFormacionPeligrosos;

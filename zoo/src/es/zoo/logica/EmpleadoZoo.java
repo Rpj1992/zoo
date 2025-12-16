@@ -103,7 +103,7 @@ public class EmpleadoZoo {
 	}
 	
 	private void validarDni (String dni) {
-		if (dni != null && dni.matches("\\d{8}`[A-Z]")) {
+		if (dni != null && dni.matches("\\d{8}[A-Z]")) {
 			this.dni = dni;
 		} else {
 			System.out.println("El DNI debe contener 8 digitos y una letra mayúscula");

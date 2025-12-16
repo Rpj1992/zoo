@@ -17,8 +17,7 @@ public class Veterinario  extends EmpleadoZoo{
 	public Veterinario() {
 	}
 
-	public Veterinario(String nombre, int edad, String dni, LocalDate fechaAlta, String turno,
-			String especialidadPrincipal, boolean puedeRealizarCirugias) {
+	public Veterinario(String nombre, int edad, String dni, LocalDate fechaAlta, String especialidadPrincipal, boolean puedeRealizarCirugias, String turno) {
 		super(nombre, edad, dni, fechaAlta, turno);
 		this.especialidadPrincipal = especialidadPrincipal;
 		this.puedeRealizarCirugias = puedeRealizarCirugias;
